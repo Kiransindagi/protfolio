@@ -25,7 +25,7 @@ const journey = [
     period: "SEPT 2023 — PRESENT",
     role: "FOUNDATIONS",
     org: "B.Tech CSE (AI & ML) · GM University, Davangere, Karnataka",
-    desc: "Currently in 6th semester. Building deep fundamentals in calculus, linear algebra, neural networks, and applied ML — simultaneously shipping real-world projects across computer vision, LLM engineering, and edge AI."
+    desc: "Currently in 7th semester, getting ready for the world. Building deep fundamentals in calculus, linear algebra, neural networks, and applied ML — simultaneously shipping real-world projects across computer vision, LLM engineering, and edge AI."
   },
 ];
 
