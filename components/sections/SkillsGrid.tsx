@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 
 const skills = [
-  { title: "Programming", tools: "Python (Primary) · SQL · JavaScript · TypeScript · C · PHP · Rust (basic)", level: 95 },
+  { title: "Programming", tools: "Python (Primary) · SQL · JavaScript · TypeScript · C · PHP (basic) · Rust (basic)", level: 95 },
   { title: "Generative AI & LLMs", tools: "Hugging Face · LangChain · LlamaIndex · RAG · AI Agents · Vision-Language Models (VLMs) · Multimodal AI · Prompt Engineering · OpenAI GPT · Gemini · Claude · Vector Databases", level: 92 },
   { title: "AI / Machine Learning", tools: "ML Pipelines · Deep Learning · Supervised & Unsupervised Learning · Model Training · Model Evaluation · Hyperparameter Tuning · Feature Engineering · Model Optimization", level: 90 },
   { title: "Computer Vision", tools: "OpenCV · TensorFlow · YOLOv8 · ResNet · Object Detection · Image Processing", level: 90 },
