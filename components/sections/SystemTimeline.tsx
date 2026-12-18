@@ -4,8 +4,14 @@ import { motion } from 'framer-motion';
 
 const journey = [
   {
+    period: "JUNE 2026 — OCT 2026",
+    role: "AI RESEARCH & IMPLEMENTATION ENGINEER INTERN",
+    org: "Raylabs · Mumbai, India (Hybrid)",
+    desc: "Developed an AI-assisted lunar landing hazard assessment workflow that analyses descent imagery to identify craters, boulders, and slope-related terrain hazards.\n\nKey Contributions:\n• Built a multimodal terrain-analysis pipeline integrating image interpretation and structured risk assessment\n• Implemented vision-language model prompts with structured outputs combining spacecraft telemetry and deterministic safety checks\n• Implemented candidate landing-site comparison, risk ranking, and API/dashboard-based decision support for SELENE\n\nStack: Python · AI/ML · Computer Vision · Vision-Language Models (VLMs) · Multimodal AI · Prompt Engineering · FastAPI · Streamlit"
+  },
+  {
     period: "OCT 2025 — DEC 2025",
-    role: "PLACEMENT INTERN",
+    role: "STUDENT INTERN",
     org: "Gem Ventures, Davangere, Karnataka",
     desc: "Architected and developed Version 1 of the university's AI-powered Placement & Internship Portal. Designed the foundation system and left after a focused 3-month build sprint.\n\nKey Features Built:\n• Student profile builder with AI-assisted content suggestions\n• AI resume generator\n• AI mock interview practice module\n• LLM-powered interview Q&A engine\n• Job & internship application management system\n\nStack: PHP · MySQL · XAMPP · Apache · LangChain · Generative AI · LLM Integration"
   },

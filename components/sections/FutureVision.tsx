@@ -130,8 +130,8 @@ export default function FutureVision() {
               <div className="flex flex-col gap-4 font-[family-name:var(--font-mono)] text-[11px] uppercase tracking-widest text-[#7B7B7B]">
                 {timeline.map((step, i) => (
                   <div key={i} className="flex flex-col gap-4">
-                    <span className={i === 0 ? "text-white" : i === timeline.length - 1 ? "text-white" : ""}>
-                      {step}
+                    <span className={i === 1 ? "text-white font-bold" : i === timeline.length - 1 ? "text-white" : ""}>
+                      {step} {i === 1 && <span className="text-[9px] text-[#7B7B7B] ml-2">[ACTIVE]</span>}
                     </span>
                     {i < timeline.length - 1 && (
                       <span className="text-[#333]">↓</span>

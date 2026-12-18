@@ -3,15 +3,15 @@
 import { motion } from 'framer-motion';
 
 const skills = [
-  { title: "Programming", tools: "Python (Primary) · Java · SQL · JavaScript · TypeScript · C · PHP", level: 95 },
-  { title: "Generative AI & LLMs", tools: "Hugging Face · LangChain · LlamaIndex · RAG · AI Agents · Prompt Engineering · OpenAI GPT · Gemini · Claude · Vector Databases", level: 92 },
-  { title: "AI / Machine Learning", tools: "ML Pipelines · Deep Learning · Model Training · Model Evaluation · Feature Engineering · Model Optimization", level: 90 },
+  { title: "Programming", tools: "Python (Primary) · Java · SQL · JavaScript · TypeScript · C · PHP · Rust", level: 95 },
+  { title: "Generative AI & LLMs", tools: "Hugging Face · LangChain · LlamaIndex · RAG · AI Agents · Vision-Language Models (VLMs) · Multimodal AI · Prompt Engineering · OpenAI GPT · Gemini · Claude · Vector Databases", level: 92 },
+  { title: "AI / Machine Learning", tools: "ML Pipelines · Deep Learning · Supervised & Unsupervised Learning · Model Training · Model Evaluation · Hyperparameter Tuning · Feature Engineering · Model Optimization", level: 90 },
   { title: "Computer Vision", tools: "OpenCV · TensorFlow · YOLOv8 · ResNet · Object Detection · Image Processing", level: 90 },
-  { title: "Data Science", tools: "NumPy · Pandas · Data Cleaning · EDA · Data Visualization · Statistical Analysis", level: 88 },
+  { title: "Data Science", tools: "NumPy · Pandas · SciPy · Matplotlib · Power BI · Data Cleaning · EDA · Time-Series Analysis · Statistical Analysis", level: 88 },
   { title: "ML Frameworks", tools: "Scikit-learn · TensorFlow · Keras · XGBoost", level: 88 },
-  { title: "Backend & APIs", tools: "FastAPI · REST APIs · PostgreSQL · MySQL · API Integration", level: 85 },
-  { title: "Frontend", tools: "React.js · Next.js · HTML5 · CSS3", level: 80 },
-  { title: "DevOps & Deployment", tools: "Docker · Git · GitHub · Linux · CI/CD · Hugging Face Spaces · Vercel", level: 85 },
+  { title: "Backend & APIs", tools: "FastAPI · Node.js · Express.js · Streamlit · REST APIs · PostgreSQL · MySQL · XAMPP · API Integration", level: 85 },
+  { title: "Frontend", tools: "React.js · Next.js · Tailwind CSS · Zustand · Tauri · HTML5 · CSS3", level: 80 },
+  { title: "DevOps & Deployment", tools: "AWS (EC2, Lambda, RDS, S3, CDK, KMS, API Gateway) · Docker · Git · GitHub · Linux · CI/CD · Hugging Face Spaces · Vercel", level: 85 },
   { title: "Development Tools", tools: "VS Code · Jupyter Notebook · Google Colab · Postman", level: 90 },
   { title: "Embedded Systems & IoT", tools: "Arduino · ESP32 · Raspberry Pi · C++ · Sensor Integration · Hardware-Software Integration", level: 85 },
 ];
